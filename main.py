@@ -119,7 +119,7 @@ def prediction(w,b, mu, std):
             sleep_hours = float(input("Sleep hours/day: "))
             screen_time = float(input("Screen time/day: "))
             questions_solved = int(input("Questions solved/day: "))
-            avg_muthi = int(input("Avg frequency of a bad habit/week: "))
+            avg_BH = int(input("Avg frequency of a bad habit/week: "))
             junk_food = int(input("Junk food/week: "))
             classes_attended = int(input("Classes attended out of last 7: "))
             mock_avg = float(input("Average percentage marks of last 3 mocks: "))
@@ -130,7 +130,7 @@ def prediction(w,b, mu, std):
                 print("Sum of hours can't be more than 24")
                 input("Press any key to exit")
                 sys.exit()
-            elif avg_muthi > 14:
+            elif avg_BH > 14:
                 print("That's too much of bad habit")
                 input("Press any key to exit")
                 sys.exit()
@@ -145,7 +145,7 @@ def prediction(w,b, mu, std):
                     sleep_hours,
                     screen_time,
                     questions_solved,
-                    avg_muthi,
+                    avg_BH,
                     junk_food,
                     classes_attended,
                     mock_avg
